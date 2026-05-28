@@ -1,0 +1,152 @@
+/* 0.  VINCULA ESTE ARCHIVO AL ARCHIVO HTML */
+/* Nota: No olvides vincular este archivo CSS en el head de tu HTML */
+/* <link href="style.css" rel="stylesheet"> */
+
+/* 1. ESTILOS GENERALES */
+/* Estilos generales para resetear márgenes y paddings, y definir la tipografía predeterminada */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+/* 2. FONDO DE PÁGINA */
+/* Estilos relacionados con el fondo de la página */
+body {
+    background: url(img/fondo.jpg) 0 0 no-repeat fixed;
+    background-size: cover;
+}
+
+/* 3. CONTENEDOR */
+/* Estilos para el contenedor principal de la página */
+#wrap-main {
+    width: 80%; /* Ocupa el total del ancho disponible de la pantalla */
+    min-height: 100vh;
+    background-color: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    margin: auto;
+}
+
+/* 4. CONTENIDO */
+/* Estilos para el contenido principal de la página */
+
+
+h1 {
+    font-size: 70px;
+    text-align: center;
+    color: #faf61d;
+    margin: 0 0 20px 0;
+    text-shadow: 2px 2px 6 px rgb(245, 255, 198);
+    font-family: "Carter One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h2 {
+    font-size: 50px;
+    text-align: center;
+    color: #cb4f15;
+    margin: 0 0 20px 0;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+    font-family: "Carter One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    
+}
+
+p {
+    margin: 20px 0;
+    color: #FFFFFF;
+    text-align: justify;
+}
+
+ul, ol {
+    padding-left: 20px;
+}
+
+ul, ol, li, h3, h4, a {
+    margin: 0;
+    color: #FFFFFF;
+}
+
+
+img, .video-container video {
+    width: 100%;
+    margin-top: 20px;
+}
+
+#wrap-main iframe {
+    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#logo {
+    height: auto;
+    width: 300px;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+audio {
+    width: 100%;
+}
+
+figcaption {
+    font-style: italic;
+    font-weight: lighter;
+    color: #FFFFFF;
+    margin: 0 auto 20px;
+}
+
+/* 5. NAVEGADOR Y FOOTER */
+/* Estilos para la navegación y el pie de página */
+nav {
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: yellow;
+    text-decoration: none;
+    color: black;
+    border-radius: 5px;
+}
+
+#footer {
+    background-color: #FFFFFF;
+    color: #000000;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+}
+/* Media Query para dispositivos móviles (pantallas de 600px o menos) */
+@media screen and (max-width: 600px) {
+    
+    /* Ajuste de los títulos para que no se desborden */
+    h1 {
+        font-size: 40px;
+    }
+    
+    h2 {
+        font-size: 34px;
+    }
+
+    /* Modificación del menú de navegación para que los botones 
+       se apilen verticalmente si no entran cómodamente de lado */
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+    
+    /* Ajuste del logo para que no quede gigante en pantallas chicas */
+    #logo {
+        width: 80%;
+    }
+}
